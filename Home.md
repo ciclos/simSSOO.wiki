@@ -29,6 +29,7 @@ Aplicación web que simula la gestión de memoria y procesos de un sistema opera
 
 > **Referencias técnicas:**
 > * [Whitespace](https://css-tricks.com/almanac/properties/w/whitespace/)
+> * [Salto de linea en CSS](https://www.esthersola.com/como-crear-un-salto-de-linea-con-css/)
 ---
 
 ### 🔹 COMMIT 2: Dibujo de los procesos
