@@ -8,13 +8,20 @@ Aplicación web que simula la gestión de memoria y procesos de un sistema opera
 ***
 
 # Codigo
-* * ## COMMIT 1: Particiones fijas. Dibujo de las particiones
-<img width="718" height="461" alt="image" src="https://github.com/user-attachments/assets/af525265-fd9b-412c-a0b2-8bc288127ed4" />
-<img width="870" height="314" alt="image" src="https://github.com/user-attachments/assets/c9e80e7a-1e7f-4d5b-b0c1-46c0eb563a0d" />
-
-[position](https://www.w3schools.com/Css/css_position.asp)
-<br>
+## COMMIT 1: Particiones fijas. Dibujo de las particiones
+<img width="416" height="273" alt="image" src="https://github.com/user-attachments/assets/39b63424-5ecd-4ee7-b3f4-67aeed15fd64" /> <br>
+* Pestaña lateral derecha memoria 
+<img width="839" height="569" alt="image" src="https://github.com/user-attachments/assets/888858d3-4d91-4f84-8c25-b7be6578fd9e" /> <br>
 [::after](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Selectors/::after)
+<br>
+[position](https://www.w3schools.com/Css/css_position.asp)
+
+* Informacion izquierda de memoria
+<img width="862" height="579" alt="image" src="https://github.com/user-attachments/assets/79678ea5-7c33-441f-b0f7-56d8c2d5b6ec" /> <br>
+
+
+<br>
+
 
 * * ## COMMIT 2. Particiones fijas. Dibujo de los procesos. 
 <img width="814" height="447" alt="image" src="https://github.com/user-attachments/assets/16400aa7-9b2a-46a1-8b4d-d111ed2e5503" />
