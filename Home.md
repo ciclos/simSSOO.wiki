@@ -35,3 +35,26 @@ Aplicación web que simula la gestión de memoria y procesos de un sistema opera
 ### 🔹 COMMIT 2: Dibujo de los procesos
 
 <img src="https://github.com/user-attachments/assets/840e414f-c678-427d-8c5a-692f28219db7"  width="700"/>
+
+
+#### 📍 Información izquierda de proceso
+
+<img   src="https://github.com/user-attachments/assets/345a08f9-813d-4721-a888-891512a6b32d" width="700"/>
+
+### 🔹 COMMIT 3: Particiones fijas. Drag and drop.  
+
+<img src="https://github.com/user-attachments/assets/6d43fca5-1501-4a94-b873-74323e5773cf" width="700" />
+
+#### 📍 Evento dragover 
+
+<img src="https://github.com/user-attachments/assets/f322a729-5c32-4d83-98a0-ba3b065e3d8b" width="700"/>
+
+#### 📍 Evento dragstart
+
+<img src="https://github.com/user-attachments/assets/249cc8a4-6a29-426d-a5ea-d17229d32afb" width="700"/>
+
+> **Referencias técnicas:**
+> * [Dragover](https://developer.mozilla.org/es/docs/Web/API/HTMLElement/dragover_event)
+> * [Data Transfer getData](https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/getData)
+> * [Data Transfer setData](https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/setData)
+---
