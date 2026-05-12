@@ -17,15 +17,12 @@ El objetivo principal es que por cada proceso que se cree estos tengan su capaci
 
 Para ello creamos clases en función de cada tamaño.A esta clase le aplicamos una nueva clase que posicionara la capacidad del proceso en bits a la izquierda, eso lo hacemos con la clase **"info-izq"** anclamos su posición con **"position: relative"** y con **"float:left"** lo empujamos hacia la izquierda. 
 
-El valor de cada partición se calcula mediante en javaScript, con **"getComputedStyle"** que me permite seleccionar un elemento creado mediante css, como es el caso del **"::after"**,y con **"getPropertyValue"** puedo acceder al  valor del **"content"** para así  poder generar el espacio de la partición en función de los megas de la misma.
+El valor de cada partición se calcula mediante en javaScript, con **"getComputedStyle"** puedo seleccionar un elemento creado mediante css, como es el caso del **"::after"**,y con **"getPropertyValue"** puedo acceder al valor del **"content"** para así poder generar el espacio de la partición en función de los megas de la misma.
 
 Para añadir el valor generado en función del tamaño de la partición en la clase **"info-izq"** en el content del after, le he añadido la función **"attr()"** que me permite añadirle un atributo al elemento creado mediante css, así una vez calculado el inicio y el fin de la partición le puedo asignar el valor a dicho atributo con **"Element.setAttribute(name, value)"**
 
 
 <img width="700" src="https://github.com/user-attachments/assets/e82e11ab-f56c-4bc1-bc1d-c108c0394933" />
-
-
-#### 📍 Pestaña lateral derecha de memoria
 
 
 > **Referencias técnicas:**
@@ -37,22 +34,19 @@ Para añadir el valor generado en función del tamaño de la partición en la cl
 > * [setAttribute()](http://developer.mozilla.org/es/docs/Web/API/Element/setAttribute)
 
 
-
-#### 📍 Información izquierda de memoria
-
-> **Referencias técnicas:**
-> * [Whitespace](https://css-tricks.com/almanac/properties/w/whitespace/)
-> * [Salto de linea en CSS](https://www.esthersola.com/como-crear-un-salto-de-linea-con-css/)
 ---
 
 ### 🔹 COMMIT 2: Dibujo de los procesos
 
-<img src="https://github.com/user-attachments/assets/840e414f-c678-427d-8c5a-692f28219db7"  width="700"/>
+El objetivo d
+
+<img width="700" src="https://github.com/user-attachments/assets/80d4459e-d0df-4639-b019-803ca0e739fd" />
 
 
-#### 📍 Información izquierda de proceso
 
-<img   src="https://github.com/user-attachments/assets/345a08f9-813d-4721-a888-891512a6b32d" width="700"/>
+> **Referencias técnicas:**
+> * [Whitespace](https://css-tricks.com/almanac/properties/w/whitespace/)
+> * [Salto de linea en CSS](https://www.esthersola.com/como-crear-un-salto-de-linea-con-css/)
 
 ### 🔹 COMMIT 3: Particiones fijas. Drag and drop.  
 
