@@ -52,16 +52,10 @@ Para que esto se aplique es necesario añadir y usar el atributo **" white-space
 > * [Salto de linea en CSS](https://www.esthersola.com/como-crear-un-salto-de-linea-con-css/)
 
 ### 🔹 COMMIT 3: Particiones fijas. Drag and drop.  
+El objetivo es hacer que los procesos sean movibles hacia las particiones de memoria, estas recogerán el elementos añadiéndolo a la partición que escuche el evento correspondiente.A su vez estas particiones de memoria guardan el valor restante de su capacidad después de que se le haya añadido un proceso.
+<img width="700" src="https://github.com/user-attachments/assets/1f1e0d59-2344-48c3-89a1-fb5975f4a025" />
 
-<img src="https://github.com/user-attachments/assets/6d43fca5-1501-4a94-b873-74323e5773cf" width="700" />
 
-#### 📍 Evento dragover 
-
-<img src="https://github.com/user-attachments/assets/f322a729-5c32-4d83-98a0-ba3b065e3d8b" width="700"/>
-
-#### 📍 Evento dragstart
-
-<img src="https://github.com/user-attachments/assets/249cc8a4-6a29-426d-a5ea-d17229d32afb" width="700"/>
 
 > **Referencias técnicas:**
 > * [Dragover](https://developer.mozilla.org/es/docs/Web/API/HTMLElement/dragover_event)
