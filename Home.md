@@ -55,6 +55,10 @@ Para que esto se aplique es necesario añadir y usar el atributo **" white-space
 
 ### 🔹 COMMIT 3: Particiones fijas. Drag and drop.  
 El objetivo es hacer que los procesos sean movibles hacia las particiones de memoria, estas recogerán el elementos añadiéndolo a la partición que escuche el evento correspondiente.A su vez estas particiones de memoria guardan el valor restante de su capacidad después de que se le haya añadido un proceso.
+
+Para que que los procesos sean drageables lo principal es que estos tenga el atributo **"draggable="true""**, de esta manera se podrá acceder a dicho proceso y preguntar por el evento **"dragstart"**, con **"dataTransfer.setData()"** asignaremos el elemento del evento y a su vez guardaremos su **"id"**. En las particiones deberos preguntar por 2 eventos el **"dragover"** y el **"drop"**.En el dragover se detendrá el evento para indicarle al navegador que vamos a gestionar la ubicación de ese elemento draggable, así se podrá lanzar el siguiente evento **"drop"** en el cual el proceso arrastrado pasa a ser hijo de la partición en la cual se deja caer dicho elemento.
+
+
 <img width="700" src="https://github.com/user-attachments/assets/1f1e0d59-2344-48c3-89a1-fb5975f4a025" />
 
 
