@@ -13,19 +13,32 @@ Aplicación web que simula la gestión de memoria y procesos de un sistema opera
 ## 💻 Código
 
 ### 🔹 COMMIT 1: Particiones fijas y dibujo de memoria
+El objetivo principal es que por cada proceso que se cree estos tengan su capacidad en megas a la derecha y a la izquierda en bits.
 
-<img  src="https://github.com/user-attachments/assets/70eb199b-5fbb-4480-9d6e-efeef7260453" width="700" />
+Para ello creamos clases en función de cada tamaño.A esta clase le aplicamos una nueva clase que posicionara la capacidad del proceso en bits a la izquierda, eso lo hacemos con la clase **"info-izq"** anclamos su posición con **"position: relative"** y con **"float:left"** lo empujamos hacia la izquierda. 
+
+El valor de cada partición se calcula mediante en javaScript, con **"getComputedStyle"** que me permite seleccionar un elemento creado mediante css, como es el caso del **"::after"**,y con **"getPropertyValue"** puedo acceder al  valor del **"content"** para así  poder generar el espacio de la partición en función de los megas de la misma.
+
+Para añadir el valor generado en función del tamaño de la partición en la clase **"info-izq"** en el content del after, le he añadido la función **"attr()"** que me permite añadirle un atributo al elemento creado mediante css, así una vez calculado el inicio y el fin de la partición le puedo asignar el valor a dicho atributo con **"Element.setAttribute(name, value)"**
+
+
+<img width="700" src="https://github.com/user-attachments/assets/e82e11ab-f56c-4bc1-bc1d-c108c0394933" />
+
 
 #### 📍 Pestaña lateral derecha de memoria
-<img src="https://github.com/user-attachments/assets/888858d3-4d91-4f84-8c25-b7be6578fd9e" width="700" />
+
 
 > **Referencias técnicas:**
 > * [Pseudo-elemento ::after](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Selectors/::after)
 > * [Propiedad Position](https://www.w3schools.com/Css/css_position.asp)
+> * [getComputedStyle()](https://developer.mozilla.org/es/docs/Web/API/Window/getComputedStyle)
+> * [getPropertyValue()](https://developer.mozilla.org/en-US/docs/Web/API/CSSStyleDeclaration/getPropertyValue)
+> * [attr()](https://developer.mozilla.org/es/docs/Web/API/Attr)
+> * [setAttribute()](http://developer.mozilla.org/es/docs/Web/API/Element/setAttribute)
+
+
 
 #### 📍 Información izquierda de memoria
-
-<img src="https://github.com/user-attachments/assets/79678ea5-7c33-441f-b0f7-56d8c2d5b6ec" width="700" />
 
 > **Referencias técnicas:**
 > * [Whitespace](https://css-tricks.com/almanac/properties/w/whitespace/)
