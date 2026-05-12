@@ -19,7 +19,7 @@ Para ello creamos clases en función de cada tamaño.A esta clase le aplicamos u
 
 El valor de cada partición se calcula mediante en javaScript, con **"getComputedStyle"** puedo seleccionar un elemento creado mediante css, como es el caso del **"::after"**,y con **"getPropertyValue"** puedo acceder al valor del **"content"** para así poder generar el espacio de la partición en función de los megas de la misma.
 
-Para añadir el valor generado en función del tamaño de la partición en la clase **"info-izq"** en el content del after, le he añadido la función **"attr()"** que me permite añadirle un atributo al elemento creado mediante css, así una vez calculado el inicio y el fin de la partición le puedo asignar el valor a dicho atributo con **"Element.setAttribute(name, value)"**
+Para añadir el valor generado en función del tamaño de la partición en la clase **"info-izq"** en el content del after, le he añadido la función **"attr()"** que me permite añadirle un atributo al elemento creado mediante css, así una vez calculado el inicio y el fin de la partición le puedo asignar el valor a dicho atributo con **"Element.setAttribute(name, value)"**.
 
 
 <img width="700" src="https://github.com/user-attachments/assets/e82e11ab-f56c-4bc1-bc1d-c108c0394933" />
@@ -38,7 +38,10 @@ Para añadir el valor generado en función del tamaño de la partición en la cl
 
 ### 🔹 COMMIT 2: Dibujo de los procesos
 
-El objetivo d
+En los procesos se ha posicionado su capacidad en megas a la derecha y a la izquierda en bits de la misma manera que en las particiones anteriores, con la diferencia de que estos valores se han generado dinámicamente mediante css. La etiqueta span del la clase **"info-izq"** se ha posicionado abajo de la clase padre con lo cual el contenido del **"::after"** de **"info-izq"** queda por encima. Para que el **"::after"** del padre tenga los saltos de linea en el **"content"** se ha utilizado el carácter **"\A"**, secuencia de escape en CSS que representa un salto de línea (Line Feed).En CSS, el símbolo \ inicia una secuencia de escape para caracteres Unicode.
+En la tabla Unicode, el valor hexadecimal A (que es 10 en decimal) corresponde al carácter Line Feed (salto de línea).
+
+Para que esto se aplique es necesario añadir y usar el atributo **" white-space: pre"** de esta manera le estamos indicando que respete los espacios en blanco, incluido el salto de linea, sin este atributo el **"\A"** no funcionaria.
 
 <img width="700" src="https://github.com/user-attachments/assets/80d4459e-d0df-4639-b019-803ca0e739fd" />
 
