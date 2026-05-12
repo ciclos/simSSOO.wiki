@@ -53,6 +53,8 @@ Para que esto se aplique es necesario añadir y usar el atributo **" white-space
 > * [Whitespace](https://css-tricks.com/almanac/properties/w/whitespace/)
 > * [Salto de linea en CSS](https://www.esthersola.com/como-crear-un-salto-de-linea-con-css/)
 
+---
+
 ### 🔹 COMMIT 3: Particiones fijas. Drag and drop.  
 El objetivo es hacer que los procesos sean movibles hacia las particiones de memoria, estas recogerán el elementos añadiéndolo a la partición que escuche el evento correspondiente.A su vez estas particiones de memoria guardan el valor restante de su capacidad después de que se le haya añadido un proceso.
 
