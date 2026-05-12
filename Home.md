@@ -68,3 +68,5 @@ Para que que los procesos sean drageables lo principal es que estos tenga el atr
 > * [Data Transfer getData](https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/getData)
 > * [Data Transfer setData](https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/setData)
 ---
+
+### 🔹 COMMIT 4: Particiones fijas. Calculo del espacio disponible. Tooltip. 
