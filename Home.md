@@ -38,7 +38,9 @@ Para añadir el valor generado en función del tamaño de la partición en la cl
 
 ### 🔹 COMMIT 2: Dibujo de los procesos
 
-En los procesos se ha posicionado su capacidad en megas a la derecha y a la izquierda en bits de la misma manera que en las particiones anteriores, con la diferencia de que estos valores se han generado dinámicamente mediante css. La etiqueta span del la clase **"info-izq"** se ha posicionado abajo de la clase padre con lo cual el contenido del **"::after"** de **"info-izq"** queda por encima. Para que el **"::after"** del padre tenga los saltos de linea en el **"content"** se ha utilizado el carácter **"\A"**, secuencia de escape en CSS que representa un salto de línea (Line Feed).En CSS, el símbolo \ inicia una secuencia de escape para caracteres Unicode.
+En los procesos se ha posicionado su capacidad en megas a la derecha y a la izquierda en bits de la misma manera que en las particiones anteriores, con la diferencia de que estos valores se han generado dinámicamente mediante css. 
+
+La etiqueta span del la clase **"info-izq"** se ha posicionado abajo de la clase padre con lo cual el contenido del **"::after"** de **"info-izq"** queda por encima. Para que el **"::after"** del padre tenga los saltos de linea en el **"content"** se ha utilizado el carácter **"\A"**, secuencia de escape en CSS que representa un salto de línea (Line Feed).En CSS, el símbolo \ inicia una secuencia de escape para caracteres Unicode.
 En la tabla Unicode, el valor hexadecimal A (que es 10 en decimal) corresponde al carácter Line Feed (salto de línea).
 
 Para que esto se aplique es necesario añadir y usar el atributo **" white-space: pre"** de esta manera le estamos indicando que respete los espacios en blanco, incluido el salto de linea, sin este atributo el **"\A"** no funcionaria.
