@@ -102,3 +102,14 @@ Esto se calcula en cada evento del drop de la partición, para ello recogemos el
 
 
 ### 🔹 COMMIT 6. Particiones fijas. Creación de procesos nuevos.
+
+Para añadir procesos se ha creado un modal, con los campos necesarios para su creación. EL objetivo es que cuado este modal aparezca el fondo de la pagina quede en otra tonalidad y el modal por encima del contenido de la web.
+
+Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalmente anclado por encima del contenido de la web, si esta propiedad el modal quedaría en el mismo plano que el contenido de la web y no se vería de fondo el contenido. También para que esta propiedad funcione de esta manera es necesario el uso de la propiedad **"z-index"** en la cual le indicamos que estará por encima de la capas anteriores.
+
+
+> **Referencias técnicas:**
+> * [position](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position)
+> * [z-index](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Properties/z-index)
+
+<img width="700"  src="https://github.com/user-attachments/assets/e7dd973f-82d1-4820-8547-0a596dcdaa40" />
