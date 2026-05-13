@@ -72,3 +72,11 @@ Para que que los procesos sean drageables lo principal es que estos tenga el atr
 ---
 
 ### 🔹 COMMIT 4: Particiones fijas. Calculo del espacio disponible. Tooltip. 
+
+El objetivo principal del tooltip es que muestre el espacio restante de la partición tanto si se ha añadido un proceso, para visualizar su capacidad restante como si no.
+
+Para posicionarlo la clase **"tooltip"** tendra un **"position: relative"** asi con **"position: absolute"** lo sacaremos del flujo normal y lo posicionaremos en la parte que tiene que posicionarse el elemento.Para que el tooltip este por encima del elemento en el cual vamos a posicionarlo usamos **"z-index: 1"**, para que no se visualize el tooltip hasta que hagamos hover por el usamos la propiedad **"visibility:hidden"** de la cual cambiaremos su estado a **visible** cuando el usuario pase por encima de la partición correspondiente.
+
+Para posicionar la flecha la sacamos por completo del contenedor con **"bottom:100%"**, con lo cual esta aparecera por la parte de arriba de la caja, para hacer la punta de la flecha usamos **"border-color: transparent  transparent var(--color-toltip) transparent"**. El orden del **border-color** es el siguiente " TOP, RIGHT, BOTTOM, LEFT " con lo cual le indicamos que solo pinte en el bottom
+
+<img width="700" src="https://github.com/user-attachments/assets/7768aa26-2258-4b55-bd2d-a6a436abca96" />
