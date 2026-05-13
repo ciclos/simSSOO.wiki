@@ -89,4 +89,16 @@ Para posicionar la flecha la sacamos por completo del contenedor con **"bottom:1
 
 ### 🔹 COMMIT 5. Particiones fijas. Limitación drag and drop según espacio. 
 
+El objetivo es que por cada intento de añadir un proceso a una partición mas pequeña que es proceso a añadir este no se añada y avise el usuario.
 
+Esto se calcula en cada evento del drop de la partición, para ello recogemos el **"height"** de la partición con **"parseInt(getComputedStyle(this).height)"** y de la misma manera recogemos el **"height"** del proceso y realizamos el calculo correspondiente, el resultado se añadira al tooltip anterior de manera informativa para el usuario. En caso de que el tamaño restante de la partición sea menor a 0 avisaremos la usuario con un mensaje
+
+<img width="700" src="https://github.com/user-attachments/assets/0568f75a-a078-403e-a386-1b90be705865" />
+
+> **Referencias técnicas:**
+> * [getComputedStyle()](https://developer.mozilla.org/es/docs/Web/API/Window/getComputedStyle)
+
+---
+
+
+### 🔹 COMMIT 6. Particiones fijas. Creación de procesos nuevos.
