@@ -121,3 +121,7 @@ Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalme
 ---
 
 ### 🔹 COMMIT 9. Particiones fijas. Pantalla reubicación.
+
+---
+
+### 🔹 COMMIT 10. Particiones fijas. Tour inicial.
