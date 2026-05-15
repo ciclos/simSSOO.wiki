@@ -105,7 +105,7 @@ Esto se calcula en cada evento del drop de la partición, para ello recogemos el
 
 Para añadir procesos se ha creado un modal, con los campos necesarios para su creación. EL objetivo es que cuado este modal aparezca el fondo de la pagina quede en otra tonalidad y el modal por encima del contenido de la web.
 
-Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalmente anclado por encima del contenido de la web, si esta propiedad el modal quedaría en el mismo plano que el contenido de la web y no se vería de fondo el contenido. También para que esta propiedad funcione de esta manera es necesario el uso de la propiedad **"z-index"** en la cual le indicamos que estará por encima de la capas anteriores.
+Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalmente anclado por encima del contenido de la web, sin esta propiedad, el modal quedaría en el mismo plano que el contenido de la web y no se vería el fondo del contenido de la web. También para que esta propiedad funcione de esta manera es necesario el uso de la propiedad **"z-index"** en la cual le indicamos que estará por encima de la capas anteriores.
 
 <img width="700" src="https://github.com/user-attachments/assets/2ad2015a-b28a-4fab-b29e-ab29d14e5e0d" />
 
@@ -118,12 +118,17 @@ Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalme
 
 ### 🔹 7. Particiones fijas. Pantalla reubicación.
 
-EL objetivo de este nodal es que el usuario pueda visualizar de forma interactiva como cambia la ubicación de un proceso teniendo en cuenta el registro base del proceso y como incrementa su memoria física respecto a la memoria virtual.
+EL objetivo de este modal es que el usuario pueda visualizar de forma interactiva como cambia la ubicación de un proceso teniendo en cuenta el registro base del proceso y como incrementa su memoria física respecto a la memoria virtual.
 
-Para ello se ha utilizado la técnica anterior para mostrar el modal sin que el contenido principal de la web deje de visualizarse
+Para ello se ha utilizado la técnica anterior para mostrar el modal sin que el contenido principal de la web deje de visualizarse.Para posicionar la tabla dentro del contenedor de modal he ha utilizado **"positon:absolute"** para que salga del flujo normal, y para poscionar la tabla del contenido los atributos **top** y **left**
+
 
 <img width="700" src="https://github.com/user-attachments/assets/a093d8c1-bb8d-4657-a97c-7e98cc0c9a00" />
 
+
+> **Referencias técnicas:**
+> * [top](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/top)
+> * [left](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/left)
 
 
 ---
