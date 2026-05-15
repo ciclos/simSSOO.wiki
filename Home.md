@@ -120,7 +120,9 @@ Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalme
 
 EL objetivo de este modal es que el usuario pueda visualizar de forma interactiva como cambia la ubicación de un proceso teniendo en cuenta el registro base del proceso y como incrementa su memoria física respecto a la memoria virtual.
 
-Para ello se ha utilizado la técnica anterior para mostrar el modal sin que el contenido principal de la web deje de visualizarse.Para posicionar la tabla dentro del contenedor de modal he ha utilizado **"positon:absolute"** para que salga del flujo normal, y para poscionar la tabla del contenido los atributos **top** y **left**
+Para ello se ha utilizado la técnica anterior para mostrar el modal sin que el contenido principal de la web deje de visualizarse.Para posicionar la tabla dentro del contenedor de modal he ha utilizado **"positon:absolute"** para que salga del flujo normal, y para posicionar la tabla del contenido los atributos **top** y **left**.
+
+En la celda del resultado por cada cambio que se hace en el input se realiza la operación de registro base  + memoria virtual , para que el sea mas perceptible ese cambio en el resultado esa celda contiene una animación.Esta animación
 
 
 <img width="700" src="https://github.com/user-attachments/assets/a093d8c1-bb8d-4657-a97c-7e98cc0c9a00" />
