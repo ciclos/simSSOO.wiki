@@ -12,7 +12,7 @@ Aplicación web que simula la gestión de memoria y procesos de un sistema opera
 
 ## 💻 Código
 
-### 🔹 COMMIT 1: Particiones fijas y dibujo de memoria
+### 🔹1. Particiones fijas y dibujo de memoria
 El objetivo principal es que por cada proceso que se cree estos tengan su capacidad en megas a la derecha y a la izquierda en bits.
 
 Para ello creamos clases en función de cada tamaño.A esta clase le aplicamos una nueva clase que posicionara la capacidad del proceso en bits a la izquierda, eso lo hacemos con la clase **"info-izq"** anclamos su posición con **"position: relative"** y con **"float:left"** lo empujamos hacia la izquierda. 
@@ -36,7 +36,7 @@ Para añadir el valor generado en función del tamaño de la partición en la cl
 
 ---
 
-### 🔹 COMMIT 2: Dibujo de los procesos
+### 🔹 2.Dibujo de los procesos
 
 En los procesos se ha posicionado su capacidad en megas a la derecha y a la izquierda en bits de la misma manera que en las particiones anteriores, con la diferencia de que estos valores se han generado dinámicamente mediante css. 
 
@@ -55,7 +55,7 @@ Para que esto se aplique es necesario añadir y usar el atributo **" white-space
 
 ---
 
-### 🔹 COMMIT 3: Particiones fijas. Drag and drop.  
+### 🔹 3. Particiones fijas. Drag and drop.  
 El objetivo es hacer que los procesos sean movibles hacia las particiones de memoria, estas recogerán el elementos añadiéndolo a la partición que escuche el evento correspondiente.A su vez estas particiones de memoria guardan el valor restante de su capacidad después de que se le haya añadido un proceso.
 
 Para que que los procesos sean drageables lo principal es que estos tenga el atributo **"draggable="true""**, de esta manera se podrá acceder a dicho proceso y preguntar por el evento **"dragstart"**, con **"dataTransfer.setData()"** asignaremos el elemento del evento y a su vez guardaremos su **"id"**. En las particiones deberos preguntar por 2 eventos el **"dragover"** y el **"drop"**.En el dragover se detendrá el evento para indicarle al navegador que vamos a gestionar la ubicación de ese elemento draggable, así se podrá lanzar el siguiente evento **"drop"** en el cual el proceso arrastrado pasa a ser hijo de la partición en la cual se deja caer dicho elemento.
@@ -71,7 +71,7 @@ Para que que los procesos sean drageables lo principal es que estos tenga el atr
 > * [Data Transfer setData](https://developer.mozilla.org/en-US/docs/Web/API/DataTransfer/setData)
 ---
 
-### 🔹 COMMIT 4: Particiones fijas. Calculo del espacio disponible. Tooltip. 
+### 🔹 4. Particiones fijas. Calculo del espacio disponible. Tooltip. 
 
 El objetivo principal del tooltip es que muestre el espacio restante de la partición tanto si se ha añadido un proceso, para visualizar su capacidad restante como si no.
 
@@ -87,7 +87,7 @@ Para posicionar la flecha la sacamos por completo del contenedor con **"bottom:1
 > * [visibility](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/visibility)
 ---
 
-### 🔹 COMMIT 5. Particiones fijas. Limitación drag and drop según espacio. 
+### 🔹 5. Particiones fijas. Limitación drag and drop según espacio. 
 
 El objetivo es que por cada intento de añadir un proceso a una partición mas pequeña que es proceso a añadir este no se añada y avise el usuario.
 
@@ -101,14 +101,14 @@ Esto se calcula en cada evento del drop de la partición, para ello recogemos el
 ---
 
 
-### 🔹 COMMIT 6 y 7. Particiones fijas. Creación de procesos nuevos. Particiones fijas. Creación de particiones nuevas.
+### 🔹 6 .Creación de procesos nuevos y creación de particiones nuevas.
 
 Para añadir procesos se ha creado un modal, con los campos necesarios para su creación. EL objetivo es que cuado este modal aparezca el fondo de la pagina quede en otra tonalidad y el modal por encima del contenido de la web.
 
 Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalmente anclado por encima del contenido de la web, si esta propiedad el modal quedaría en el mismo plano que el contenido de la web y no se vería de fondo el contenido. También para que esta propiedad funcione de esta manera es necesario el uso de la propiedad **"z-index"** en la cual le indicamos que estará por encima de la capas anteriores.
 
+<img width="700" src="https://github.com/user-attachments/assets/2ad2015a-b28a-4fab-b29e-ab29d14e5e0d" />
 
-<img width="700"  src="https://github.com/user-attachments/assets/e7dd973f-82d1-4820-8547-0a596dcdaa40" />
 
 > **Referencias técnicas:**
 > * [position](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position)
@@ -116,11 +116,30 @@ Aquí la propiedad **"position:fixed"**  ha permitido que el modal quede totalme
 
 ---
 
-### 🔹 COMMIT 8. Particiones fijas. Calculo de direcciones fisicas en función del tamaño de las particiones.
+### 🔹 7. Particiones fijas. Pantalla reubicación.
+
+EL objetivo de este nodal es que el usuario pueda visualizar de forma interactiva como cambia la ubicación de un proceso teniendo en cuenta el registro base del proceso y como incrementa su memoria física respecto a la memoria virtual.
+
+Para ello se ha utilizado la técnica anterior para mostrar el modal sin que el contenido principal de la web deje de visualizarse
+
+<img width="700" src="https://github.com/user-attachments/assets/a093d8c1-bb8d-4657-a97c-7e98cc0c9a00" />
+
+
 
 ---
 
-### 🔹 COMMIT 9. Particiones fijas. Pantalla reubicación.
+### 🔹 8. Tour inicial.
+
+El objetivo de este tour es enseñar al usuario las partes de la app y como se pueden interactuar con ellas.
+
+Para ello en el contenedor del tour se ha utilizado **"position:absolute"** y con **"z-index:100"** lo posicionamos por encima del contenido.Para que esta capa quede translucida, en el brackgroun-color le ponemos un valor en el alpha lo que nos hace que el fondo quede con una capa media que nos permite seguir visualizando el fondo.
+
+
+
+
+
+<img width="700" src="https://github.com/user-attachments/assets/b04a5ef3-c7ad-4f1f-ba4d-8b37f03800f4" />
+
 
 ---
 
