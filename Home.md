@@ -122,7 +122,7 @@ EL objetivo de este modal es que el usuario pueda visualizar de forma interactiv
 
 Para ello se ha utilizado la técnica anterior para mostrar el modal sin que el contenido principal de la web deje de visualizarse.Para posicionar la tabla dentro del contenedor de modal he ha utilizado **"positon:absolute"** para que salga del flujo normal, y para posicionar la tabla del contenido los atributos **top** y **left**.
 
-En la celda del resultado por cada cambio que se hace en el input se realiza la operación de registro base + memoria virtual , para que el proceso de la operación sea más perceptible para el usuario se activa una animación cada vez que hay un cambio en dicho input.Esta animación se basa en cambiar la escala del tamaño de la celda.Para que al finalizar la animación mantenga el tamaño establecido en el ultimo keyframe se ha usado **"animation-fill-mode: forwards"**, si esta propiedad el elemento volvería a su estado original antes de la animación.
+En la celda del resultado por cada cambio que se hace en el input se realiza la operación de registro base + memoria virtual, para que el proceso de la operación sea más perceptible para el usuario se activa una animación cada vez que hay un cambio en dicho input.Esta animación se basa en cambiar la escala del tamaño de la celda.Para que al finalizar la animación mantenga el tamaño establecido en el ultimo keyframe se ha usado **"animation-fill-mode: forwards"**, si esta propiedad el elemento volvería a su estado original antes de la animación.
 Para añadir esta animación cada vez que el input escuche el evento asignado "change" ha sido necesario el uso de **"offsetWidth"** después de quitar la animación para volver a añadírsela al elemento, es necesario ya que al quitar la clase para volver a añadirla y que se ejecute el navegador puede considerar que no ha habido ningún cambio en el DOM y omitir la animación, con **"offsetWidth"** obligamos al navegador a recalcular el diseño, con lo cual ahora si recibe el cambio de haber añadido nuevamente la animación pop de la suma.
 
 <img width="700" src="https://github.com/user-attachments/assets/a093d8c1-bb8d-4657-a97c-7e98cc0c9a00" />
@@ -131,6 +131,9 @@ Para añadir esta animación cada vez que el input escuche el evento asignado "c
 > **Referencias técnicas:**
 > * [top](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/top)
 > * [left](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/left)
+> * [animation-fill-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-fill-mode)
+
+
 
 
 ---
@@ -139,15 +142,25 @@ Para añadir esta animación cada vez que el input escuche el evento asignado "c
 
 El objetivo de este tour es enseñar al usuario las partes de la app y como se pueden interactuar con ellas.
 
-Para ello en el contenedor del tour se ha utilizado **"position:absolute"** y con **"z-index:100"** lo posicionamos por encima del contenido.Para que esta capa quede translucida, en el brackgroun-color le ponemos un valor en el alpha lo que nos hace que el fondo quede con una capa media que nos permite seguir visualizando el fondo.
+Para ello en el contenedor del tour se ha utilizado **"position:absolute"** y con **"z-index:100"** lo posicionamos por encima del contenido.Para que esta capa quede translucida, en el brackgroun-color le ponemos un valor en el alpha, lo que hace que el fondo quede con una capa media que nos permite seguir visualizando el fondo.
+Para las cajas que contienen la información del contenido a explicar, se le ha añadido un span, este span contiene una flecha que apunta hacia el elemento a explicar.Para poder colocar esta flecha donde nos plazca en el contenedor de la instrucción se le ha añadido **position:absolute**.Este span tiene 4 clases adicionales, que son las encargadas de  posicionar nuestra flechita en la dirección que queramos. Para posicionar estas clases se ha usado **"transform: rotate(90deg)"** el valor se ha ido cambiando según la orientación del mismo.
 
+Para pasar de un instrucción a otra se ha hecho con valores numéricos con javaScript y dependiendo de la instrucción en la que nos encontremos pasara a la instrucción que le corresponda activando y desactivando la caja de instrucción que le siga con **"display: none"** y **"display:block"**.En la paso del tour para las explicaciones se ha usado esta misma propiedad para mostrar contenido necesario a mostrar al usuario como los modales de creación de particiones y procesos.
 
+En el proceso de pasar de una instrucción a otra también se le ha añadido una animación con el objetivo de que su aparición dinámica sea mas suave visualmente.Esta animación también sea hecho con **"transform: scale(0)"** y **"animation-fill-mode: forwards"**.
 
-
+En la instrucción 7 se muestra como se puede añadir un proceso a una animación para ello también se ha hecho uso de las animaciones para hacer el efecto de drag del proceso sobre la partición.Para hacer la animación de movimiento se ha usado la propiedades **"left"** y **"bottom"**, también para que esta animación sobresalga de la veladura del fondo de la web se ha añadido **"z-index"**.En la finalización de dicha animación se ha añadido un evento para cuando esta termine, el proceso movido se añada a la partición con **"appendChild"** y pasando a la siguiente instrucción de manera automática.
 
 <img width="700" src="https://github.com/user-attachments/assets/b04a5ef3-c7ad-4f1f-ba4d-8b37f03800f4" />
 
+> **Referencias técnicas:**
+
+> * [transform](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Properties/transform)
+> * [display](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Properties/display)
+> * [animation-fill-mode](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-fill-mode)
 
 ---
 
-### 🔹 COMMIT 10. Particiones fijas. Tour inicial.
+### 🔹 9. Procesos. Dibujo tablas para procesos. Tabla de llegada. Colocación de los elementos.
+
+
