@@ -163,4 +163,10 @@ En la instrucción 7 se muestra como se puede añadir un proceso a una animació
 
 ### 🔹 9. Procesos. Dibujo tablas para procesos. Tabla de llegada. Colocación de los elementos.
 
+Para posicionar las tablas se ha seguido el mismo planteamiento usado anteriormente, el contenedor principal que contiene las distintas tablas tiene la propiedad  **"position: relative"**, y a su vez los contenedores dentro del mismo **"position:absolute"** para posicionar cada elemento de manera individual según la necesidad.
 
+
+<img width="700" src="https://github.com/user-attachments/assets/f808b848-3840-4dcb-8485-87c6e4ae3605" />
+
+> **Referencias técnicas:**
+> * [Propiedad Position](https://www.w3schools.com/Css/css_position.asp)
