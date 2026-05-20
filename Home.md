@@ -170,3 +170,9 @@ Para posicionar las tablas se ha seguido el mismo planteamiento usado anteriorme
 
 > **Referencias técnicas:**
 > * [Propiedad Position](https://www.w3schools.com/Css/css_position.asp)
+---
+
+### 🔹 10.Procesos. Añadido de filas en función de las filas de la tabla de llegada. Aumento de columnas.
+
+---
+### 🔹 11.Procesos. Captura del ratón y representación.
