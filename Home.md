@@ -176,7 +176,9 @@ Para posicionar las tablas se ha seguido el mismo planteamiento usado anteriorme
 
 EL objetivo principal es que el usuario añada procesos y que por cada proceso se añada una fila a las tablas de algoritmos de planificación.Para ello se le ha asignado a cada tabla un id único.Primero se añadirá la fila a la tabla de procesos, con **"querySelector"**  accederemos al **tbody** de la tabla de procesos, creamos un **tr** con **"createElement"** y por cada celda que tiene nuestra tabla, en este caso 3 celdas, añadimos un **td**.
 
-Para añadir las filas correspondientes a las tablas de cada algoritmo llamamos una función pasándole como parámetro el id de cada tabla, de esta manera accedemos al id de cada tabla y con ello a su tbody. La complejidad en este momento esta en acceder a los **td**, para ello con **querySelectorAll** hacemos lo siguiente -> **"querySelectorAll("table#" + tablaId + " tbody tr:first-child td").length"**, accedemos a la tabla y a su **tbody**, cogemos su primer hijo en este caso el primer **tr** y muy **importante** contamos cuantos **td** tiene el **tr**, este valor es el que nos va a marcar la longitud de nuestras tablas ya que esta longitud podrá variar dependiendo de cada tabla ya que también se podrán añadir columnas a cada tabla de algoritmos planificados. De esta manera  crearemos tantos **td** como cantidad de td tengamos en el **tr** inicial de la tabla.Para que estos **td** sean visibles les añadimos **"&nbsp;"** esto nos crea un espacio en cada celda creada para que sean visibles.
+Para añadir las filas correspondientes a las tablas de cada algoritmo llamamos una función pasándole como parámetro el id de cada tabla, de esta manera accedemos al id de cada tabla y con ello a su tbody. La complejidad en este momento esta en acceder a los **td**, para ello con **querySelectorAll** hacemos lo siguiente -> **"querySelectorAll("table#" + tablaId + " tbody tr:first-child td").length"**, accedemos a la tabla y a su **tbody**, cogemos su primer hijo en este caso el primer **tr** y muy **importante** contamos cuantos **td** tiene el **tr**, este valor es el que nos va a marcar la longitud de nuestras tablas ya que esta longitud podrá variar dependiendo de cada tabla ya que también se podrán añadir columnas a cada tabla de algoritmos planificados. De esta manera  crearemos tantos **td** como cantidad de td tengamos en el **tr** inicial de la tabla.Para que estos **td** sean visibles les añadimos **"&nbsp"** esto nos crea un espacio en cada celda creada para que sean visibles.
+
+Ahora el segundo objetivo es poder añadir columnas a nuestras tablas de algoritmos, para ello vamos a seguir ligeramente la metodología anterior, acceder a cada tabla por su id, y añadir a cada  **tr** de la tabla en cuestión un **"td"**,ahora viene la complejidad de coger la posición del ultimo de **"td"** del **"tr"** y lo hacemos asi **"document.querySelector("table#" + tablaId + " tbody tr:first-child").cells.length - 1;"**
 
 
 <img width="700" src="https://github.com/user-attachments/assets/28e3b852-8615-4619-b35e-3c60b8677024" />
@@ -185,7 +187,7 @@ Para añadir las filas correspondientes a las tablas de cada algoritmo llamamos 
 
 > **Referencias técnicas:**
 > * [first-child](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Selectors/:first-child)
-> * [](https://www.w3schools.com/html/html_entities.asp)
+> * [&nbsp](https://www.w3schools.com/html/html_entities.asp)
 
 ---
 ### 🔹 11.Procesos. Captura del ratón y representación.
