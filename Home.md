@@ -174,8 +174,8 @@ Para posicionar las tablas se ha seguido el mismo planteamiento usado anteriorme
 
 ### 🔹 10.Procesos. Añadido de filas en función de las filas de la tabla de llegada. Aumento de columnas.
 
-EL objetivo principal es que el usuario añada procesos y que por cada proceso se añada una fila a las tablas de algoritmos de planificación.Para ello se le ha asignado a cada tabla un id único.Primero se añadirá la fila a la tabla de procesos, con **"querySelector"**  accederemos al **tbody** de la tabla de procesos, se recorre y se crea un **tr** con **"createElement"** y por cada celda que tiene nuestra tabla en este caso 3 celdas, añadimos un **td**.
-Para añadir las filas correspondientes a las tablas de cada algoritmo llamamos una función pasándole como parámetro el id de cada tabla, de esta manera
+EL objetivo principal es que el usuario añada procesos y que por cada proceso se añada una fila a las tablas de algoritmos de planificación.Para ello se le ha asignado a cada tabla un id único.Primero se añadirá la fila a la tabla de procesos, con **"querySelector"**  accederemos al **tbody** de la tabla de procesos, creamos un **tr** con **"createElement"** y por cada celda que tiene nuestra tabla, en este caso 3 celdas, añadimos un **td**.
+Para añadir las filas correspondientes a las tablas de cada algoritmo llamamos una función pasándole como parámetro el id de cada tabla, de esta manera accedemos al id de cada tabla y con ello a su tbody. La complejidad en este momento esta en acceder a los **td**, para ello con **querySelectorAll** hacemos lo siguiente -> **"querySelectorAll("table#" + tablaId + " tbody tr:first-child td").length"**, accedemos a la tabla y a su **tbody**, cogemos su primer hijo en este caso el primer **tr** y muy **importante** contamos cuantos **td** tiene el **tr**, este valor es el que nos va a marcar la longitud de nuestras tablas ya que esta longitud podrá variar dependiendo de cada tabla ya que también se podrán añadir columnas a cada tabla de algoritmos planificados.
 
 > **Referencias técnicas:**
 > * [Propiedad Position](https://www.w3schools.com/Css/css_position.asp)
@@ -183,7 +183,7 @@ Para añadir las filas correspondientes a las tablas de cada algoritmo llamamos 
 ### 🔹 11.Procesos. Captura del ratón y representación.
 
 El objetivo es que  cuando el usuario haga click en una celda de cualquiera de las tablas de algoritmos planificados se añada una "E" y si hace dobleClick una "X".
-Para ello se accede al dom y por cada celda de nuestra fila de la tabla preguntamos por los eventos **"click"** y **"dblclick"**, y con un **"innerText"** escribimos en esa celda el carácter en cuestión.
+Para ello se accede al DOM y por cada celda de nuestra fila de la tabla preguntamos por los eventos **"click"** y **"dblclick"** con un **"innerText"** escribimos en esa celda el carácter en cuestión.
 Para que esta acción se mas notable para el usuario se ha reutilizado el la animación "pop" usada en la suma de la reubicación, y para ello se ha utilizado la misma técnica de añadido de la animación usando **"void filaTiempos.cells[index].offsetWidth"** para que el DOM recalcule el css.
 
 <img width="700" src="https://github.com/user-attachments/assets/a785f403-ab34-40e4-bfd1-d0d5bc050ea3" />
